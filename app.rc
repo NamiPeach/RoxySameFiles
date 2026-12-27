@@ -1,0 +1,23 @@
+#include <windows.h>
+1 ICON "icon.ico"
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,4,0,0
+PRODUCTVERSION 1,4,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040004B0"
+    BEGIN
+      VALUE "FileDescription", "Shows files and folders with the same contents. Deletes only to the Recycle Bin."
+      VALUE "ProductName", "Roxy Same Files"
+      VALUE "FileVersion", "1.4.0"
+      VALUE "ProductVersion", "1.4.0"
+      VALUE "OriginalFilename", "RoxySameFiles.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0400, 0x04B0
+  END
+END
